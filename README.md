@@ -1,2 +1,3 @@
-# simple-travel-planner-0ltw
-Automated issue comment bot repository
+# Simple Travel Planner 0Ltw
+
+Automated issue comment bot repository.
